@@ -9,3 +9,8 @@ Team Members: Vernon Chan, Zane Ali, Rebecca Krieger, Jackson Kurtz, Sean Reddel
 3. Click the Build button (Play button) to run a local build in an iOS simulator.
 
 ## Backend
+Instructions: Once repo is cloned, “npm start” will start the server
+
+Platform: node.js server, npm package manager, MongoDB database
+Node.js packages: body-parser, express, mongoose, morgan, nodemon (detailed in package.js file)
+Continuous Integration environment: Travis CI
